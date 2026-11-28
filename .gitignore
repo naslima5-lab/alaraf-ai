@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+config.json
+dist/
+build/
+models/
+paket/
+*.zip
+*.exe
+.venv/
