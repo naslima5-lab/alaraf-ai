@@ -1,0 +1,53 @@
+{
+  "kuota": {
+    "tamu": 10,
+    "bonus_daftar": 15,
+    "total_daftar": 25,
+    "gambar": 3,
+    "kebijakan": "Tamu mendapat 10 permintaan per hari. Setelah mendaftar dengan email, pengguna mendapat tambahan 15 sehingga total 25 permintaan per hari. Pembuatan gambar dibatasi 3 kali per hari untuk semua pengguna. Langganan berbayar akan dibuka setelah peluncuran. Bila kuota habis, pengguna diarahkan untuk masuk atau menghubungi admin melalui WhatsApp."
+  },
+  "fitur": [
+    "Obrolan cerdas berkesinambungan yang mengingat konteks pesan sebelumnya",
+    "Cari Kitab: pencarian dan telaah referensi dari 8.593 kitab turats",
+    "Terjemah Arab, Indonesia, dan Inggris",
+    "Buat Gambar: membuat gambar atau poster dari perintah teks",
+    "Antarmuka multi-bahasa: Indonesia, Arab, dan Inggris",
+    "Versi offline Windows dan aplikasi Android"
+  ],
+  "founder": {
+    "nama": "H. Muhammad Nasrullah, Lc., Dipl.",
+    "alamat": "Pondok Pesantren Nurul Abror, Pamarayan, Serang, Banten",
+    "whatsapp": "62819619191",
+    "whatsapp_tampil": "0819 6191 91",
+    "instagram": "https://www.instagram.com/nas.maruf/",
+    "instagram_tampil": "@nas.maruf",
+    "email": "nas.lima5@gmail.com"
+  },
+  "bsi": {
+    "bank": "Bank Syariah Indonesia (BSI)",
+    "nomor": "7141424313",
+    "atas_nama": "Muhammad Nasrullah",
+    "pesan": "Dukungan Anda membantu biaya server, kuota API, dan pengembangan fitur baru. Terima kasih."
+  },
+  "tautan": {
+    "web": "https://alaraf.onrender.com",
+    "installer": "https://github.com/naslima5-lab/alaraf-ai/releases/download/v4.0/AI-Al-Araf-Setup-v4.exe",
+    "paket_offline": "https://github.com/naslima5-lab/alaraf-ai/releases/tag/v4.0",
+    "apk": "https://github.com/naslima5-lab/alaraf-ai/releases/latest",
+    "repo": "https://github.com/naslima5-lab/alaraf-ai",
+    "syarat": "/syarat"
+  },
+  "teks": {
+    "versi": "1.0",
+    "syarat": [
+      "AL ARAF AI adalah layanan gratis dengan kuota harian: tamu 10 permintaan, pengguna terdaftar 25 permintaan, dan 3 gambar per hari.",
+      "Jawaban AI bersifat bantuan belajar, bukan fatwa resmi. Untuk keputusan hukum, rujuk kepada ulama yang berkompeten.",
+      "Kutipan ayat dan hadis diambil dari database yang disediakan aplikasi. Periksa kembali ke sumber asli sebelum disebarkan.",
+      "Data yang disimpan hanya nama, email, dan kata sandi terenkripsi untuk keperluan akun serta pembatasan kuota. Data tidak dijual.",
+      "Dilarang menggunakan layanan untuk konten terlarang, menyesatkan, atau merugikan pihak lain.",
+      "Dukungan melalui rekening BSI bersifat sukarela dan tidak menambah kuota.",
+      "Ketentuan dapat berubah; versi terbaru akan ditampilkan saat aplikasi dibuka."
+    ],
+    "pesan_offline": "Koneksi terputus. AL ARAF AI memakai mesin lokal di perangkat: jawaban lebih lambat dan pengetahuan terbatas pada data yang tersedia."
+  }
+}
