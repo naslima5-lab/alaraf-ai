@@ -1,0 +1,6 @@
+fastapi==0.165.0
+uvicorn==0.55.0
+# Fase 16: server memakai Postgres (Neon) bila DATABASE_URL diisi; tanpa
+# pustaka ini _pg_tersedia() selalu False dan sinkronisasi hanya menumpang
+# SQLite dalam kontainer yang hilang setiap redeploy.
+psycopg[binary]==3.3.9
